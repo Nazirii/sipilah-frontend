@@ -1,5 +1,7 @@
 # SiPilah (web)
 
+![A conveyor of e-waste photos, each tagged with the group it belongs to](docs/images/banner.jpg)
+
 Operator screen for a prototype that sorts e-waste by visual similarity: it recognizes an item from a camera or photo and says which bin it goes to.
 
 **Result:** 1st place, Satria Data 2026 (this app was the demo for the final presentation)  
